@@ -1,0 +1,1952 @@
+*** IR Dump After Pre-ISel Intrinsic Lowering (pre-isel-intrinsic-lowering) ***
+; ModuleID = '../../0_h2blb_tests/input.ll'
+source_filename = "../../0_h2blb_tests/input.ll"
+target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Expand large div/rem (expand-large-div-rem) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Expand large fp convert (expand-large-fp-convert) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Expand Atomic instructions (atomic-expand) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After SVE intrinsics optimizations (aarch64-sve-intrinsic-opts) ***
+; ModuleID = '../../0_h2blb_tests/input.ll'
+source_filename = "../../0_h2blb_tests/input.ll"
+target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Simplify the CFG (simplifycfg) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Canonicalize natural loops (loop-simplify) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Loop Data Prefetch (loop-data-prefetch) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Falkor HW Prefetch Fix (aarch64-falkor-hwpf-fix) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Module Verifier (verify) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Canonicalize natural loops (loop-simplify) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Merge contiguous icmps into a memcmp (mergeicmps) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Expand memcmp() to load/stores (expand-memcmp) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Lower Garbage Collection Instructions (gc-lowering) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Shadow Stack GC Lowering (shadow-stack-gc-lowering) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Remove unreachable blocks from the CFG (unreachableblockelim) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Constant Hoisting (consthoist) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Replace intrinsics with calls to vector library (replace-with-veclib) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Partially inline calls to library functions (partially-inline-libcalls) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Instrument function entry/exit with calls to e.g. mcount() (post inlining) (post-inline-ee-instrument) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Scalarize Masked Memory Intrinsics (scalarize-masked-mem-intrin) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Expand reduction intrinsics (expand-reductions) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After AArch64 Stack Tagging (aarch64-stack-tagging) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Complex Deinterleaving Pass (complex-deinterleaving) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Interleaved Load Combine Pass (interleaved-load-combine) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Interleaved Access Pass (interleaved-access) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After SME ABI Pass (aarch64-sme-abi) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Type Promotion (type-promotion) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After CodeGen Prepare (codegenprepare) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Exception handling preparation (dwarf-eh-prepare) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After AArch64 Promote Constant (aarch64-promote-const) ***
+; ModuleID = '../../0_h2blb_tests/input.ll'
+source_filename = "../../0_h2blb_tests/input.ll"
+target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Merge internal globals (global-merge) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After ObjC ARC contraction (objc-arc-contract) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Prepare callbr (callbrprepare) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Safe Stack instrumentation pass (safe-stack) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+*** IR Dump After Module Verifier (verify) ***
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+# *** IR Dump After AArch64 Instruction Selection (aarch64-isel) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Local Dynamic TLS Access Clean-up (aarch64-local-dynamic-tls-cleanup) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Finalize ISel and expand pseudo-instructions (finalize-isel) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After SME Peephole Optimization pass (aarch64-sme-peephole-opt) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Early Tail Duplication (early-tailduplication) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Optimize machine instruction PHIs (opt-phis) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Slot index numbering (slotindexes) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+16B	  %0:gpr64common = COPY $x0
+32B	  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+48B	  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+112B	  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+128B	  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+144B	  $w0 = COPY %7:gpr32
+160B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Merge disjoint stack slots (stack-coloring) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Local Stack Slot Allocation (localstackalloc) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Remove dead machine instructions (dead-mi-elimination) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Condition Optimizer (aarch64-condopt) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Conditional Compares (aarch64-ccmp) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine InstCombiner (machine-combiner) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Conditional Branch Tuning (aarch64-cond-br-tuning) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Early If-Conversion (early-ifcvt) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Store Pair Suppression (aarch64-stp-suppress) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 SIMD instructions optimization pass (aarch64-simdinstr-opt) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Stack Tagging PreRA (aarch64-stack-tagging-pre-ra) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Early Machine Loop Invariant Code Motion (early-machinelicm) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine Common Subexpression Elimination (machine-cse) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  %7:gpr32 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  $w0 = COPY %7:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine code sinking (machine-sink) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Peephole Optimizations (peephole-opt) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Remove dead machine instructions (dead-mi-elimination) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 MI Peephole Optimization pass (aarch64-mi-peephole-opt) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Dead register definitions (aarch64-dead-defs) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Detect Dead Lanes (detect-dead-lanes) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Init Undef Pass (init-undef) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Process Implicit Definitions (processimpdefs) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Remove unreachable machine basic blocks (unreachable-mbb-elimination) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr %5:gpr32, %6:gpr32
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Live Variable Analysis (livevars) ***:
+# Machine code for function load_i16x2: IsSSA, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY killed $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui killed %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  RET_ReallyLR implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Eliminate PHI nodes for register allocation (phi-node-elimination) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY killed $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui killed %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  RET_ReallyLR implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Two-Address instruction pass (twoaddressinstruction) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, TiedOpsRewritten
+Function Live Ins: $x0 in %0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  %0:gpr64common = COPY killed $x0
+  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+  %4:gpr32 = LDRHHui killed %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+  $w0 = ADDWrr killed %5:gpr32, killed %6:gpr32
+  RET_ReallyLR implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Slot index numbering (slotindexes) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, TiedOpsRewritten
+Function Live Ins: $x0 in %0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+16B	  %0:gpr64common = COPY killed $x0
+32B	  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+48B	  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  %4:gpr32 = LDRHHui killed %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  %5:gpr32 = ADDWrr killed %2:gpr32, killed %1:gpr32
+112B	  %6:gpr32 = ADDWrr killed %4:gpr32, killed %3:gpr32
+128B	  $w0 = ADDWrr killed %5:gpr32, killed %6:gpr32
+144B	  RET_ReallyLR implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Register Coalescer (register-coalescer) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, TiedOpsRewritten
+Function Live Ins: $x0 in %0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+16B	  %0:gpr64common = COPY $x0
+32B	  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+48B	  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  %5:gpr32 = ADDWrr %2:gpr32, %1:gpr32
+112B	  %6:gpr32 = ADDWrr %4:gpr32, %3:gpr32
+128B	  $w0 = ADDWrr %5:gpr32, %6:gpr32
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Rename Disconnected Subregister Components (rename-independent-subregs) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, TiedOpsRewritten
+Function Live Ins: $x0 in %0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+16B	  %0:gpr64common = COPY $x0
+32B	  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+48B	  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  %5:gpr32 = ADDWrr %2:gpr32, %1:gpr32
+112B	  %6:gpr32 = ADDWrr %4:gpr32, %3:gpr32
+128B	  $w0 = ADDWrr %5:gpr32, %6:gpr32
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine Instruction Scheduler (machine-scheduler) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, TiedOpsRewritten
+Function Live Ins: $x0 in %0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+16B	  %0:gpr64common = COPY $x0
+32B	  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+48B	  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  %5:gpr32 = ADDWrr %2:gpr32, %1:gpr32
+112B	  %6:gpr32 = ADDWrr %4:gpr32, %3:gpr32
+128B	  $w0 = ADDWrr %5:gpr32, %6:gpr32
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Post Coalescer pass (aarch64-post-coalescer-pass) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, TiedOpsRewritten
+Function Live Ins: $x0 in %0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+16B	  %0:gpr64common = COPY $x0
+32B	  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+48B	  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  %5:gpr32 = ADDWrr %2:gpr32, %1:gpr32
+112B	  %6:gpr32 = ADDWrr %4:gpr32, %3:gpr32
+128B	  $w0 = ADDWrr %5:gpr32, %6:gpr32
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Greedy Register Allocator (greedy) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0 in %0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+16B	  %0:gpr64common = COPY $x0
+32B	  %1:gpr32 = LDRHHui %0:gpr64common, 0 :: (load (s16) from %ir.source, align 8)
+48B	  %2:gpr32 = LDRHHui %0:gpr64common, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  %3:gpr32 = LDRHHui %0:gpr64common, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  %4:gpr32 = LDRHHui %0:gpr64common, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  %5:gpr32 = ADDWrr %2:gpr32, %1:gpr32
+112B	  %6:gpr32 = ADDWrr %4:gpr32, %3:gpr32
+128B	  $w0 = ADDWrr %5:gpr32, %6:gpr32
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Virtual Register Rewriter (virtregrewriter) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+32B	  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+48B	  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+112B	  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+128B	  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Register Allocation Pass Scoring (regallocscoringpass) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+32B	  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+48B	  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+112B	  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+128B	  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Stack Slot Coloring (stack-slot-coloring) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+0B	bb.0 (%ir-block.0):
+	  liveins: $x0
+32B	  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+48B	  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+64B	  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+80B	  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+96B	  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+112B	  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+128B	  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+144B	  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine Copy Propagation Pass (machine-cp) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine Loop Invariant Code Motion (machinelicm) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Redundant Copy Elimination (aarch64-copyelim) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After A57 FP Anti-dependency breaker (aarch64-a57-fp-load-balancing) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Remove Redundant DEBUG_VALUE analysis (removeredundantdebugvalues) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Fixup Statepoint Caller Saved (fixup-statepoint-caller-saved) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After PostRA Machine Sink (postra-machine-sink) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Shrink Wrapping analysis (shrink-wrap) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Prologue/Epilogue Insertion & Frame Finalization (prologepilog) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine Late Instructions Cleanup Pass (machine-latecleanup) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Control Flow Optimizer (branch-folder) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Tail Duplication (tailduplication) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine Copy Propagation Pass (machine-cp) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Post-RA pseudo instruction expansion pass (postrapseudos) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  renamable $w8 = ADDWrr killed renamable $w9, killed renamable $w8
+  renamable $w9 = ADDWrr killed renamable $w11, killed renamable $w10
+  $w0 = ADDWrr killed renamable $w8, killed renamable $w9
+  RET_ReallyLR implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 pseudo instruction expansion pass (aarch64-expand-pseudo) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 load / store optimization pass (aarch64-ldst-opt) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Insert KCFI indirect call checks (kcfi) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 speculation hardening pass (aarch64-speculation-hardening) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Falkor HW Prefetch Fix Late Phase (aarch64-falkor-hwpf-fix-late) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After PostRA Machine Instruction Scheduler (postmisched) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Analyze Machine Code For Garbage Collection (gc-analysis) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Branch Probability Basic Block Placement (block-placement) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Insert fentry calls (fentry-insert) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Insert XRay ops (xray-instrumentation) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Implement the 'patchable-function' attribute (patchable-function) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Workaround A53 erratum 835769 pass (aarch64-fix-cortex-a53-835769-pass) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Contiguously Lay Out Funclets (funclet-layout) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Remove Loads Into Fake Uses (remove-loads-into-fake-uses) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After StackMap Liveness Analysis (stackmap-liveness) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Live DEBUG_VALUE analysis (livedebugvalues) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Machine Sanitizer Binary Metadata (machine-sanmd) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+*** IR Dump After Machine Outliner (machine-outliner) ***
+; ModuleID = '../../0_h2blb_tests/input.ll'
+source_filename = "../../0_h2blb_tests/input.ll"
+target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+
+define i16 @load_i16x2(ptr %source) {
+  %h0 = load i16, ptr %source, align 8
+  %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+  %h1 = load i16, ptr %idx1, align 8
+  %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+  %h2 = load i16, ptr %idx2, align 8
+  %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+  %h3 = load i16, ptr %idx3, align 8
+  %add1 = add i16 %h1, %h0
+  %add2 = add i16 %h3, %h2
+  %res = add i16 %add1, %add2
+  ret i16 %res
+}
+# *** IR Dump After AArch64 sls hardening pass (aarch64-sls-hardening) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Pointer Authentication (aarch64-ptrauth) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Branch Targets (aarch64-branch-targets) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Branch relaxation pass (branch-relaxation) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After AArch64 Compress Jump Tables (aarch64-jump-tables) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Insert CFI remember/restore state instructions (cfi-fixup) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Stack Frame Layout Analysis (stack-frame-layout) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+
+# *** IR Dump After Unpack machine instruction bundles (unpack-mi-bundles) ***:
+# Machine code for function load_i16x2: NoPHIs, TracksLiveness, NoVRegs, TiedOpsRewritten, TracksDebugUserValues
+Function Live Ins: $x0
+
+bb.0 (%ir-block.0):
+  liveins: $x0
+  renamable $w8 = LDRHHui renamable $x0, 0 :: (load (s16) from %ir.source, align 8)
+  renamable $w9 = LDRHHui renamable $x0, 1 :: (load (s16) from %ir.idx1, align 8)
+  renamable $w10 = LDRHHui renamable $x0, 2 :: (load (s16) from %ir.idx2, align 8)
+  renamable $w11 = LDRHHui killed renamable $x0, 3 :: (load (s16) from %ir.idx3, align 8)
+  $w8 = ADDWrs killed renamable $w9, killed renamable $w8, 0
+  $w9 = ADDWrs killed renamable $w11, killed renamable $w10, 0
+  $w0 = ADDWrs killed renamable $w8, killed renamable $w9, 0
+  RET undef $lr, implicit killed $w0
+
+# End machine code for function load_i16x2.
+

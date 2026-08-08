@@ -1,0 +1,100 @@
+--- |
+  ; ModuleID = '../../0_h2blb_tests/input.ll'
+  source_filename = "../../0_h2blb_tests/input.ll"
+  target datalayout = "e-m:e-p270:32:32-p271:32:32-p272:64:64-i8:8:32-i16:16:32-i64:64-i128:128-n32:64-S128-Fn32"
+  
+  define i16 @load_i16x2(ptr %source) {
+    %h0 = load i16, ptr %source, align 8
+    %idx1 = getelementptr inbounds i16, ptr %source, i64 1
+    %h1 = load i16, ptr %idx1, align 8
+    %idx2 = getelementptr inbounds i16, ptr %source, i64 2
+    %h2 = load i16, ptr %idx2, align 8
+    %idx3 = getelementptr inbounds i16, ptr %source, i64 3
+    %h3 = load i16, ptr %idx3, align 8
+    %add1 = add i16 %h1, %h0
+    %add2 = add i16 %h3, %h2
+    %res = add i16 %add1, %add2
+    ret i16 %res
+  }
+
+...
+---
+name:            load_i16x2
+alignment:       4
+exposesReturnsTwice: false
+legalized:       false
+regBankSelected: false
+selected:        false
+failedISel:      false
+tracksRegLiveness: true
+hasWinCFI:       false
+noPhis:          false
+isSSA:           true
+noVRegs:         false
+hasFakeUses:     false
+callsEHReturn:   false
+callsUnwindInit: false
+hasEHCatchret:   false
+hasEHScopes:     false
+hasEHFunclets:   false
+isOutlined:      false
+debugInstrRef:   false
+failsVerification: false
+tracksDebugUserValues: false
+registers:
+  - { id: 0, class: gpr64common, preferred-register: '', flags: [  ] }
+  - { id: 1, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 2, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 3, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 4, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 5, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 6, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 7, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 8, class: gpr32, preferred-register: '', flags: [  ] }
+  - { id: 9, class: gpr32, preferred-register: '', flags: [  ] }
+liveins:
+  - { reg: '$x0', virtual-reg: '%0' }
+frameInfo:
+  isFrameAddressTaken: false
+  isReturnAddressTaken: false
+  hasStackMap:     false
+  hasPatchPoint:   false
+  stackSize:       0
+  offsetAdjustment: 0
+  maxAlignment:    1
+  adjustsStack:    false
+  hasCalls:        false
+  stackProtector:  ''
+  functionContext: ''
+  maxCallFrameSize: 0
+  cvBytesOfCalleeSavedRegisters: 0
+  hasOpaqueSPAdjustment: false
+  hasVAStart:      false
+  hasMustTailInVarArgFunc: false
+  hasTailCall:     false
+  isCalleeSavedInfoValid: false
+  localFrameSize:  0
+  savePoint:       ''
+  restorePoint:    ''
+fixedStack:      []
+stack:           []
+entry_values:    []
+callSites:       []
+debugValueSubstitutions: []
+constants:       []
+machineFunctionInfo: {}
+body:             |
+  bb.0 (%ir-block.0):
+    liveins: $x0
+  
+    %0:gpr64common = COPY $x0
+    %1:gpr32 = LDRHHui %0, 0 :: (load (s16) from %ir.source, align 8)
+    %2:gpr32 = LDRHHui %0, 1 :: (load (s16) from %ir.idx1, align 8)
+    %3:gpr32 = LDRHHui %0, 2 :: (load (s16) from %ir.idx2, align 8)
+    %4:gpr32 = LDRHHui %0, 3 :: (load (s16) from %ir.idx3, align 8)
+    %5:gpr32 = ADDWrr killed %2, killed %1
+    %6:gpr32 = ADDWrr killed %4, killed %3
+    $w0 = ADDWrr %5, %6
+    RET_ReallyLR implicit $w0
+
+...
